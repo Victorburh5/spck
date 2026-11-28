@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.head {
+    width: 100%;
+    height: 75px;
+    background: linear-gradient(to right, #064420, #0B6B35);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-bottom: 3px solid #D2AF72;
+}
+
+.head div {
+    color: white;
+    font-size: 17px;
+    font-family: Arial;
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 23px !important;
+    font-weight: bold;
+    color: #D2AF72 !important;
+}
+
+.head div:hover {
+    color: #D2AF72;
+}
+.home{
+    color: white;
+    font-size: large;
+    font: caption;
+}
+.about {
+    color: white;
+    font-size: large;
+    font-family: Arial;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.about:hover {
+    color: #D2AF72;
+}
+.wish{
+    color: white;
+    font-size: large;
+    font: caption;
+}
+.media{
+    color: white;
+    font-size: large;
+    font: caption;
+}
+.note{
+    color: white;
+    font-size: large;
+    font: caption;
+}
+.img{
+    width: 100%;
+}
+.chu{
+    color: #D2AF72;
+}
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://i0.wp.com/picjumbo.com/wp-content/uploads/christmas-time-decorations-hero-background-image-free-photo.jpg?w=2210&quality=70');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    font-size: 400%;
+}
+.chuyen{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color:#D2AF72 ;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: small;
+}
+.chuyen:hover{
+    background-color: green;
+}
+.footer {
+    width: 100%;
+    background-color: #064420;
+    color: white;
+    /* text-align: center; */
+    padding: 35px 20px;
+    border-top: 3px solid #D2AF72;
+    margin-top: 50px;
+}
+
+
+.f_w {
+    display: flex;
+    justify-content:space-around;
+}
+.footer h2 {
+    color: #D2AF72;
+    margin-bottom: 10px;
+}
+
+.tif {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.tif div {
+    cursor: pointer;
+}
+
+.tif div:hover {
+    color: #D2AF72;
+}
+
+.copy {
+    font-size: 13px;
+    color: #ccc;
+    margin-top: 20px;
+    text-align: center;
+}
