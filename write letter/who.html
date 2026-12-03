@@ -1,64 +1,148 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Noel verse</title>
     <link rel="stylesheet" href="who.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
+
     <header class="head">
         <div class="logo">🎄 Noel verse</div>
-        <div class="home" style="text-decoration:underline ; color: #D2AF72">Home</div>
+        <a href="http://127.0.0.1:5500/Home/home.html" class="home">Home</a>
         <a href="http://127.0.0.1:5500/about/about.html" class="about">About</a>
-        <div class="note">Write letter</div>
+        <div class="note" style="text-decoration:underline; color:#D2AF72">Write letter</div>
         <div class="media">Media</div>
         <div class="in">Sign in</div>
     </header>
+
     <div class="hero">
-        <h1>PICK WHO TO SEND</h1>
-        <div class="chuyen">
-            Write your friends, family a letter now!    
-        </div>
+        <h1>PICK A RECEIVER</h1>
     </div>
+
+    <div class="container">
+
+        <div class="noi-de-nhap">
+
+            <h1>CHRISTMAS LETTER</h1>
+            <p class="subtitle">Who will receive your heartwarming letter?</p>
+
+            <div class="form-content">
+
+                <h4>
+                    Recipient's Name
+                    <i class="fa-solid fa-tree"></i>
+                </h4>
+
+                <div class="input-box">
+                    <input type="text" id="fname" name="fname"
+                        placeholder="Enter recipient's name">
+                    <i class="fa-solid fa-pen"></i>
+                </div>
+
+                <h4 class="category-title">Choose a category</h4>
+
+                <div class="tag">
+                    <label class="tags">
+                        <input type="radio" name="category" value="Family">
+                        Family 👪
+                    </label>
+
+                    <label class="tags">
+                        <input type="radio" name="category" value="Friends">
+                        Friends 🎅
+                    </label>
+
+                    <label class="tags">
+                        <input type="radio" name="category" value="Lover">
+                        Lover ❤️
+                    </label>
+
+                    <label class="tags">
+                        <input type="radio" name="category" value="Teacher">
+                        Teacher 🧑‍🏫
+                    </label>
+                </div>
+
+                <a href="http://127.0.0.1:5500/write%20letter/thu1.html" class="next-btn">
+                    Continue
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <p class="bottom-text">
+                    <i class="fa-solid fa-snowflake"></i>
+                    Spread some Christmas happiness
+                    <i class="fa-solid fa-snowflake"></i>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
     <footer class="footer">
         <div class="f_w">
+
             <div class="footer-logo">
                 <h2>🎄 Noel verse</h2>
                 <p>Make this Christmas a little more magical.</p>
-                <p>Send heartfelt letters, create your holiday wishlist, </p>
+                <p>Send heartfelt letters, create your holiday wishlist,</p>
                 <p>and count down the days to the most wonderful time of the year with</p>
                 <p>the people you love.</p>
+
                 <h3>ADDRESS</h3>
                 <p>🎅 North Pole Workshop:Area 51, Madrid, VietNam</p>
                 <p>✉️ Email: hello@noelverse.com</p>
             </div>
+
             <div class="footer-links">
                 <h3>Quick links</h3>
+
                 <div class="tif">
                     <div>Home</div>
                     <div>About</div>
                     <div>Wish list</div>
                     <div>Media</div>
                 </div>
-                <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA">My Youtube channel<i class="fa-brands fa-youtube"></i></a>
+
+                <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" class="link">
+                    My Youtube channel <i class="fa-brands fa-youtube"></i>
+                </a>
                 <br>
-                <a href="https://www.facebook.com/Cristiano/">My facebook<i class="fa-brands fa-facebook"> </i></a>
+
+                <a href="https://www.facebook.com/Cristiano/" class="link">
+                    My facebook <i class="fa-brands fa-facebook"></i>
+                </a>
                 <br>
-                <a href="https://www.tiktok.com/@realmadrid?lang=en">My tiktok<i class="fa-brands fa-tiktok"></i></a>
+
+                <a href="https://www.tiktok.com/@realmadrid?lang=en" class="link">
+                    My tiktok <i class="fa-brands fa-tiktok"></i>
+                </a>
             </div>
+
             <div class="footer-map">
                 <h3>Our location</h3>
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3105.1636834331402!2d-77.03775299840521!3d38.89737207935928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b7bcdecbb1df%3A0x715969d86d0b76bf!2zTmjDoCBUcuG6r25n!5e0!3m2!1svi!2s!4v1794643923131!5m2!1svi!2s"
-                    width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy"
-                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    width="300" height="150" style="border:0;"
+                    allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
             </div>
+
         </div>
+
         <div>
             <p class="copy">© 2026 Noel verse. Made with Christmas spirit.</p>
         </div>
 
     </footer>
+
 </body>
 </html>

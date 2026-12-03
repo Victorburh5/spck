@@ -1,0 +1,273 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.head {
+    width: 100%;
+    height: 75px;
+    background: linear-gradient(to right, #064420, #0B6B35);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-bottom: 3px solid #D2AF72;
+    z-index: 10;
+}
+
+.head div {
+    color: white;
+    font-size: 17px;
+    font-family: Arial;
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 23px !important;
+    font-weight: bold;
+    color: #D2AF72 !important;
+}
+
+.head div:hover {
+    color: #D2AF72;
+}
+
+.home, .about {
+    color: white;
+    font-size: large;
+    font-family: Arial;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.home:hover, .about:hover {
+    color: #D2AF72;
+}
+
+.wish, .media, .note {
+    color: white;
+    font-size: large;
+    font: caption;
+}
+
+.img {
+    width: 100%;
+}
+
+.chu {
+    color: #D2AF72;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://i0.wp.com/picjumbo.com/wp-content/uploads/christmas-time-decorations-hero-background-image-free-photo.jpg?w=2210&quality=70');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    font-size: 400%;
+}
+
+/* Letter section */
+
+.letter-section {
+    width: 100%;
+    padding: 70px 20px;
+    background-color: #F8F5ED;
+    display: flex;
+    justify-content: center;
+}
+
+.letter-container {
+    width: 650px;
+    max-width: 100%;
+    text-align: center;
+}
+
+.letter-heading {
+    margin-bottom: 35px;
+}
+
+.letter-heading h1 {
+    color: #064420;
+    font-family: Georgia;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.letter-heading p {
+    color: #777;
+    font-family: Arial;
+    font-size: 15px;
+}
+
+.letter-paper {
+    background-color: #FFFCF2;
+    border: 2px solid #D2AF72;
+    border-radius: 12px;
+    padding: 35px 45px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    text-align: left;
+}
+
+.letter-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #064420;
+    border-bottom: 1px solid #D2AF72;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.letter-top h2 {
+    font-family: Georgia;
+    font-size: 25px;
+}
+
+.letter-top i {
+    color: #D2AF72;
+    font-size: 20px;
+}
+
+.letter-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.letter-content label {
+    color: #064420;
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.letter-content input,
+.letter-content textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #D2AF72;
+    background-color: transparent;
+    outline: none;
+    padding: 12px 5px;
+    font-family: Arial;
+    font-size: 15px;
+    color: #333;
+}
+
+.letter-content input:focus,
+.letter-content textarea:focus {
+    border-bottom: 2px solid #064420;
+}
+
+.letter-content textarea {
+    height: 220px;
+    resize: vertical;
+    line-height: 1.8;
+    background-image: linear-gradient(transparent 95%, #E8DCC4 95%);
+    background-size: 100% 36px;
+}
+
+.letter-bottom {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.letter-bottom p {
+    color: #064420;
+    font-family: Georgia;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.letter-bottom input {
+    width: 180px;
+    text-align: right;
+}
+
+.letter-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #B49A68;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.send-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 14px 40px;
+    background-color: #064420;
+    color: #D2AF72;
+    text-decoration: none;
+    border-radius: 8px;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background-color: #0B6B35;
+    transform: translateY(-3px);
+}
+.footer {
+    width: 100%;
+    background-color: #064420;
+    color: white;
+    padding: 35px 20px;
+    border-top: 3px solid #D2AF72;
+    margin-top: 0;
+}
+
+.f_w {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer h2 {
+    color: #D2AF72;
+    margin-bottom: 10px;
+}
+
+.tif {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.tif div {
+    cursor: pointer;
+}
+
+.tif div:hover {
+    color: #D2AF72;
+}
+
+.copy {
+    font-size: 13px;
+    color: #ccc;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+}

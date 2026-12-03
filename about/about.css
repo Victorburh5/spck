@@ -45,7 +45,16 @@
 .home:hover {
     color: #D2AF72;
 }
-
+.note{
+    color: white;
+    font-size: large;
+    font-family: Arial;
+    text-decoration: none;
+    cursor: pointer;
+}
+.note:hover{
+    color: #D2AF72;
+}
 .about {
     color: white;
     font-size: large;
@@ -266,4 +275,8 @@
     color: #ccc;
     margin-top: 20px;
     text-align: center;
+}
+.link{
+    text-decoration: none;
+    color: white;
 }

@@ -1,8 +1,10 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
+
 .head {
     width: 100%;
     height: 75px;
@@ -14,6 +16,7 @@
     top: 0;
     left: 0;
     border-bottom: 3px solid #D2AF72;
+    z-index: 10;
 }
 
 .head div {
@@ -32,12 +35,8 @@
 .head div:hover {
     color: #D2AF72;
 }
-.home{
-    color: white;
-    font-size: large;
-    font: caption;
-}
-.about {
+
+.home, .about {
     color: white;
     font-size: large;
     font-family: Arial;
@@ -45,30 +44,24 @@
     cursor: pointer;
 }
 
-.about:hover {
+.home:hover, .about:hover {
     color: #D2AF72;
 }
-.wish{
+
+.wish, .media, .note {
     color: white;
     font-size: large;
     font: caption;
 }
-.media{
-    color: white;
-    font-size: large;
-    font: caption;
-}
-.note{
-    color: white;
-    font-size: large;
-    font: caption;
-}
-.img{
+
+.img {
     width: 100%;
 }
-.chu{
+
+.chu {
     color: #D2AF72;
 }
+
 .hero {
     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://i0.wp.com/picjumbo.com/wp-content/uploads/christmas-time-decorations-hero-background-image-free-photo.jpg?w=2210&quality=70');
     background-size: cover;
@@ -82,33 +75,165 @@
     text-align: center;
     font-size: 400%;
 }
-.chuyen{
-    display: inline-block;
-    padding: 10px 20px;
-    background-color:#D2AF72 ;
-    color: white;
-    text-decoration: none;
-    border-radius: 10px;
-    font-size: small;
+
+.container {
+    width: 100%;
+    min-height: 620px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background-color: #F8F5ED;
 }
-.chuyen:hover{
-    background-color: green;
+
+.noi-de-nhap {
+    width: 450px;
+    max-width: 100%;
+    padding: 40px 35px;
+    border: 2px solid #D2AF72;
+    border-radius: 15px;
+    text-align: center;
+    background: linear-gradient(rgba(255, 252, 242, 0.94), rgba(255, 252, 242, 0.94)),
+        url("../anh-nhap.png");
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.noi-de-nhap h1 {
+    color: #064420;
+    font-family: Georgia;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    font-family: Arial;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-content h4 {
+    color: #064420;
+    font-family: Arial;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.form-content h4 i {
+    color: #D2AF72;
+    margin-left: 5px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #D2AF72;
+    border-radius: 8px;
+    padding: 0 12px;
+    background-color: white;
+}
+
+.input-box input {
+    width: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    font-family: Arial;
+}
+
+.input-box i {
+    color: #D2AF72;
+}
+
+.category-title {
+    margin-top: 30px;
+}
+
+.tag {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.tags {
+    border: 1px solid #D2AF72;
+    border-radius: 20px;
+    padding: 10px 14px;
+    font-size: 14px;
+    color: #064420;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tags input {
+    accent-color: #064420;
+    cursor: pointer;
+}
+
+.tags:hover {
+    background-color: #064420;
+    color: white;
+    border-color: #064420;
+}
+
+.tags:has(input:checked) {
+    background-color: #064420;
+    color: white;
+}
+
+.next-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 14px;
+    margin-top: 35px;
+    background-color: #064420;
+    color: #D2AF72;
+    text-decoration: none;
+    border-radius: 8px;
+    font-family: Arial;
+    font-weight: bold;
+    
+}
+
+.next-btn:hover {
+    background-color: #0B6B35;
+    transform: translateY(-3px);
+}
+
+.bottom-text {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 25px;
 }
 .footer {
     width: 100%;
     background-color: #064420;
     color: white;
-    /* text-align: center; */
     padding: 35px 20px;
     border-top: 3px solid #D2AF72;
-    margin-top: 50px;
+    margin-top: 0;
 }
-
 
 .f_w {
     display: flex;
-    justify-content:space-around;
+    justify-content: space-around;
 }
+
 .footer h2 {
     color: #D2AF72;
     margin-bottom: 10px;
@@ -134,4 +259,9 @@
     color: #ccc;
     margin-top: 20px;
     text-align: center;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
 }

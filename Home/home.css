@@ -1,8 +1,11 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
+
+
 .head {
     width: 100%;
     height: 75px;
@@ -14,6 +17,7 @@
     top: 0;
     left: 0;
     border-bottom: 3px solid #D2AF72;
+    z-index: 10;
 }
 
 .head div {
@@ -32,11 +36,13 @@
 .head div:hover {
     color: #D2AF72;
 }
-.home{
+
+.home {
     color: white;
     font-size: large;
     font: caption;
 }
+
 .about {
     color: white;
     font-size: large;
@@ -48,29 +54,40 @@
 .about:hover {
     color: #D2AF72;
 }
-.wish{
+
+.wish {
     color: white;
     font-size: large;
     font: caption;
 }
-.media{
+
+.media {
     color: white;
     font-size: large;
     font: caption;
 }
-.note{
+
+.note {
     color: white;
     font-size: large;
-    font: caption;
+    font-family: Arial;
+    text-decoration: none;
+    cursor: pointer;
 }
-.img{
-    width: 100%;
-}
-.chu{
+
+.note:hover {
     color: #D2AF72;
 }
+
+
+.chu {
+    color: #D2AF72;
+}
+
 .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://i0.wp.com/picjumbo.com/wp-content/uploads/christmas-time-decorations-hero-background-image-free-photo.jpg?w=2210&quality=70');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('https://i0.wp.com/picjumbo.com/wp-content/uploads/christmas-time-decorations-hero-background-image-free-photo.jpg?w=2210&quality=70');
+
     background-size: cover;
     background-position: center;
     height: 80vh;
@@ -82,51 +99,273 @@
     text-align: center;
     font-size: 400%;
 }
-.chuyen{
+
+.chuyen {
     display: inline-block;
-    padding: 10px 20px;
-    background-color:#D2AF72 ;
+    padding: 12px 22px;
+    background-color: #D2AF72;
     color: white;
     text-decoration: none;
     border-radius: 10px;
-    font-size: small;
+    font-size: 15px;
+    margin-top: 20px;
+    transition: 0.3s;
 }
-.chuyen:hover{
-    background-color: green;
+
+.chuyen:hover {
+    background-color: #064420;
+    transform: translateY(-5px);
 }
-.cod{
-    margin-top:50px ;
+
+.welcome {
+    padding: 65px 30px;
+    text-align: center;
+    background-color: #F8F5ED;
+}
+
+.welcome h1 {
+    color: #064420;
+    font-family: Georgia;
+    margin-bottom: 15px;
+}
+
+.welcome > p {
+    color: #777;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.welcome-icon {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 45px;
+}
+
+.welcome-icon div {
+    width: 230px;
+    padding: 25px 15px;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #E8DCC4;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.welcome-icon div:hover {
+    transform: translateY(-8px);
+}
+
+.welcome-icon i {
+    font-size: 30px;
+    color: #D2AF72;
+    margin-bottom: 15px;
+}
+
+.welcome-icon h3 {
+    color: #064420;
+    margin-bottom: 10px;
+}
+
+.welcome-icon p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.popular {
+    padding: 65px 20px;
+    text-align: center;
+    font-family: Arial;
+    background-color: white;
+}
+
+.popular h1 {
+    color: #064420;
+    margin-bottom: 12px;
+    font-family: Georgia;
+}
+
+.popular > p {
+    color: #777;
+}
+
+.themes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    width: 250px;
+    text-align: center;
+    font-family: Arial;
+    cursor: pointer;
+}
+
+.card div {
     width: 100%;
-    height: 200px;
+    height: 180px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+.card h3 {
+    margin-top: 15px;
+    color: #064420;
+}
+
+.card p {
+    color: #777;
+    font-size: 14px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.card:hover div {
+    transform: translateY(-8px);
+}
+
+.card:hover h3 {
+    color: #D2AF72;
+}
+
+.theme1 {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjA19T-tWvyectkZ9kcK3sAdeYsm7YMaC1OjeNOSYkzA&s=10');
+}
+
+.theme2 {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEtFLEtl6SbzKy_rBhMHlpAOotZ7tM1ANF5Gzam69dw&s=10');
+}
+
+.theme3 {
+    background-image: url('https://images.template.net/128188/christmas-letter-background-cw2e4.jpg');
+}
+
+
+.cod {
+    width: 100%;
+    padding: 65px 20px;
     display: flex;
     justify-content: center;
+    background-color: #F8F5ED;
 }
+
 .step {
-    width: 50%;
-    height: 200px;
-    border: solid;
-    border-radius: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font: caption;
+    width: 650px;
+    max-width: 100%;
+    padding: 40px;
+    border: 1px solid #D2AF72;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
 }
+
+.step h1 {
+    color: #064420;
+    font-family: Georgia;
+    margin-bottom: 12px;
+}
+
+.step-intro {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.steps-list {
+    text-align: left;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.number {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    background-color: #064420;
+    color: #D2AF72;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.step-item h3 {
+    color: #064420;
+    margin-bottom: 5px;
+}
+
+.step-item p {
+    color: #777;
+    font-size: 14px;
+}
+
+.start-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    margin-top: 25px;
+    background-color: #064420;
+    color: #D2AF72;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background-color: #0B6B35;
+    transform: translateY(-4px);
+}
+
+.quote {
+    padding: 65px 20px;
+    text-align: center;
+    background-color: #064420;
+    color: white;
+    margin-bottom:30px ;
+}
+
+.quote h1 {
+    color: #D2AF72;
+    font-family: Georgia;
+    margin: 15px 0;
+}
+
+.quote p {
+    font-style: italic;
+    font-size: 16px;
+}
+
+.quote i {
+    color: #D2AF72;
+}
+
+
 .footer {
     width: 100%;
     background-color: #064420;
     color: white;
-    /* text-align: center; */
     padding: 35px 20px;
     border-top: 3px solid #D2AF72;
-    margin-top: 50px;
+    margin-top: 0;
 }
-
 
 .f_w {
     display: flex;
-    justify-content:space-around;
+    justify-content: space-around;
 }
+
 .footer h2 {
     color: #D2AF72;
     margin-bottom: 10px;
@@ -153,60 +392,8 @@
     margin-top: 20px;
     text-align: center;
 }
-.popular {
-    margin-top: 50px;
-    text-align: center;
-    font-family: Arial;
-}
 
-.popular h1 {
-    color: #064420;
-    margin-bottom: 10px;
-}
-
-.themes {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 30px;
-}
-
-.card {
-    width: 250px;
-    text-align: center;
-    font-family: Arial;
-    cursor: pointer;
-}
-
-.card div {
-    width: 100%;
-    height: 180px;
-    border-radius: 12px;
-    background-size: cover;
-    background-position: center;
-    transition: 0.3s;
-}
-
-.card h3 {
-    margin-top: 12px;
-    color: #064420;
-}
-.card:hover div {
-    transform: translateY(-8px);
-}
-
-.card:hover h3 {
-    color: #D2AF72;
-}
-
-.theme1 {
-    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjA19T-tWvyectkZ9kcK3sAdeYsm7YMaC1OjeNOSYkzA&s=10');
-}
-
-.theme2 {
-    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEtFLEtl6SbzKy_rBhMHlpAOotZ7tM1ANF5Gzam69dw&s=10');
-}
-
-.theme3 {
-    background-image: url('https://images.template.net/128188/christmas-letter-background-cw2e4.jpg');
+.link {
+    text-decoration: none;
+    color: white;
 }
